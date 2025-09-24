@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Poseidon",
+    "age": 1,
+    "weight": 50,
+    "breed": "Australian Shepherd",
+    "isFloofer": true,
+    "createdAt": "2025-09-17T21:10:03.875Z"
+  },
+  {
+    "id": 2,
+    "name": "Abbie",
+    "age": 1,
+    "weight": 35,
+    "breed": "Australian Shepherd",
+    "isFloofer": true,
+    "createdAt": "2025-09-17T21:10:21.054Z"
+  }
+]
